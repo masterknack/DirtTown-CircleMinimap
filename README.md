@@ -8,6 +8,8 @@ Standalone **circular topographic minimap HUD** mod for **Dirt Town**, powered b
 
 ![Circle Minimap in-game](assets/minimap.png)
 
+![Close-up of the circular minimap and its position marker](assets/minimap_closeup.jpg)
+
 ## Features
 
 - **Instant Frame-1 Terrain Map:** Renders live terrain immediately on map load using native `minimap` / `site_map` texture capture — no need to open the ESC map first.
